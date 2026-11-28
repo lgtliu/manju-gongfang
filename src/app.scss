@@ -1,0 +1,119 @@
+page,
+body {
+  background: #0e0b16;
+  color: #f5f1ea;
+  font-family: 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei', sans-serif;
+  font-size: 28px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+view,
+text,
+input,
+textarea,
+scroll-view {
+  box-sizing: border-box;
+}
+
+.app-page {
+  min-height: 100vh;
+  padding-bottom: 168px;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(255, 107, 74, 0.16), transparent 42%),
+    radial-gradient(circle at 92% 8%, rgba(139, 92, 246, 0.18), transparent 46%),
+    #0e0b16;
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin: 48px 32px 24px;
+}
+
+.section-title {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.section-sub {
+  font-size: 22px;
+  color: #8b829f;
+}
+
+.btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 96px;
+  border-radius: 48px;
+  background: linear-gradient(120deg, #ff6b4a, #ff9f43 70%, #ffc24b);
+  color: #1a1014;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  box-shadow: 0 16px 40px rgba(255, 107, 74, 0.28);
+}
+
+.btn-primary.is-ghost {
+  background: rgba(255, 255, 255, 0.06);
+  border: 2px solid rgba(255, 255, 255, 0.14);
+  color: #f5f1ea;
+  box-shadow: none;
+}
+
+.btn-primary.is-disabled {
+  opacity: 0.4;
+  box-shadow: none;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 64px;
+  padding: 0 28px;
+  margin: 0 16px 16px 0;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  color: #b8b0c9;
+  font-size: 26px;
+}
+
+.chip.is-active {
+  background: rgba(255, 107, 74, 0.16);
+  border-color: rgba(255, 107, 74, 0.7);
+  color: #ffb08f;
+  font-weight: 600;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 26px;
+  color: #9c93ae;
+  letter-spacing: 1px;
+}
+
+.field-input,
+.field-textarea {
+  width: 100%;
+  padding: 24px 28px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.09);
+  color: #f5f1ea;
+  font-size: 28px;
+}
+
+.field-textarea {
+  min-height: 176px;
+  line-height: 1.6;
+}
+
+.field-placeholder {
+  color: #6f6782;
+}
