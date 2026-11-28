@@ -32,7 +32,7 @@ AI 漫剧创作抖音小程序：从故事设定到剧本、分镜与成片预�
 ## 目录结构
 
 ```text
-drama-skills
+manju-gongfang
 ├── config/                 # Taro 构建配置（dev / prod）
 ├── src/
 │   ├── app.config.ts       # 页面注册与全局窗口配置
